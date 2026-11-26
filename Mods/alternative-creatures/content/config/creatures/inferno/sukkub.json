@@ -1,0 +1,260 @@
+{
+	"mdtSukkub": {
+		"name": {
+			"singular": "Succubus",
+			"plural": "Succubi"
+		},
+		"faction": "inferno",
+		"level": 4,
+		"upgrades": [
+			"mdtLilim"
+		],
+		"cost": {
+			"gold": 275
+		},
+		"speed": 7,
+		"hitPoints": 25,
+		"shots": 8,
+		"attack": 12,
+		"defense": 7,
+		"damage": {
+			"max": 8,
+			"min": 5
+		},
+		"fightValue": 481,
+		"aiValue": 490,
+		"advMapAmount": {
+			"min": 10,
+			"max": 20
+		},
+		"growth": 4,
+		"abilities": {
+			"shoter": {
+				"type": "SHOOTER"
+			},
+			"canFly": {
+				"type": "FLYING"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY"
+			},
+			"spellAfterAttack": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "mdtHateSpike",
+				"val": 1
+			},
+			"towDemonMarker": {
+				"type": "tides-of-war.alternative-creatures:demons",
+				"val": 1
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "earth",
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"val": 100
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		],
+		"graphics": {
+			"iconLarge": "creatures/inferno/iconsBig/sukkubBig.bmp",
+			"iconSmall": "creatures/inferno/iconsSmall/sukkubSmall.bmp",
+			"map": "creatures/inferno/map/sukkubMap.def",
+			"animation": "creatures/inferno/battle/Csukub.def",
+			"animationTime": {
+				"attack": 1,
+				"idle": 10,
+				"walk": 0.8
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"projectile": "creatures/inferno/battle/projectile/null.def",
+				"attackClimaxFrame": 8,
+				"offset": {
+					"lowerX": 28,
+					"lowerY": 3,
+					"middleX": 62,
+					"middleY": -53,
+					"upperX": 37,
+					"upperY": -98
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound": {
+			"attack": "creatures/inferno/sukkub/SUCCATTACK.wav",
+			"defend": "creatures/inferno/sukkub/SUCCDFND.wav",
+			"killed": "creatures/inferno/sukkub/SUCCDEAD.wav",
+			"move": "creatures/inferno/sukkub/SUCCMOVE.wav",
+			"wince": "creatures/inferno/sukkub/SUCCHIT.wav",
+			"shoot": "creatures/inferno/sukkub/SUCCSHOT.wav"
+		}
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"mdtVerstan" : {
+		"class" : "alchemist",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/tower/verstan_spec-small.bmp",
+			"specialtyLarge" : "heroes/tower/verstan_spec-big.bmp",
+			"large" : "heroes/tower/verstan_portrait-big.bmp",
+			"small" : "heroes/tower/verstan_portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "gremlin",
+				"min" : 30,
+				"max" : 40
+			},
+			{
+				"creature" : "stoneGargoyle",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "ironGolem",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "mysticism",
+				"level" : "basic"
+			},
+			{
+				"skill" : "ballistics",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"resistance" : {
+					"type" : "MAGIC_RESISTANCE",
+					"val" : 10,
+					"valueType" : "ADDITIVE_VALUE",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "mdtDrakeGolem", "includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"spellbook" : [
+			"haste"
+		],
+		"texts" : {
+			"name" : "Verstan",
+			"biography" : "Verstan has been fascinated by constructing Golems since childhood. His inquisitiveness and challenging questions often perplexed even the best constructors. Not much time has past before Gavin Magnus himself noticed Verstan's potential and ordered him constructing new kinds of Golems, based on the accomplishments of the Red Dwarves.",
+			"specialty" : {
+				"name" : "Drake Golems",
+				"description" : "All Drake Golems and Dragon Golems gain additional 10% magic resistance.",
+				"tooltip" : "Creature Bonus: Drake Golems"
+			}
+		}
+	}
+}

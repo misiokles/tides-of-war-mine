@@ -1,0 +1,33 @@
+{
+	"name" : "Less random start",
+	"description" : "Heroes with a starting army always have all troops (and a war machine), without the possibility of absence of any of them. Towns with Fort always have level 2 dwelling built by default.",
+	"modType" : "Compatibility",
+	"author" : "avatar",
+	"contact" : "https://forum.vcmi.eu/",
+	"version" : "1.0",
+	"compatibility" : {
+		"min" : "1.2"
+	},
+	"depends" : [
+		"hota.lessrandomstart"
+	],
+	"settings" : {
+		"heroes" : {
+			"startingStackChances" : [
+				100,
+				100,
+				100
+			]
+		},
+		"towns" : {
+			"startingDwellingChances" : [
+				100,
+				100
+			]
+		}
+	},
+	"czech" : {
+		"name" : "Méně náhodný start",
+		"description" : "Hrdinové s počáteční armádou vždy mají všechny jednotky a bojový stroj, bez možnosti, že by některá z nich chyběla. Města s tvrzí mají vždy automaticky postavené obydlí pro jednotky 2. úrovně."
+	}
+}

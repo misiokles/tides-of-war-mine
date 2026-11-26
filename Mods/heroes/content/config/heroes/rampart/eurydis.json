@@ -1,0 +1,51 @@
+{
+  "mdtEurydis": {
+    "class": "ranger",
+    "female": true,
+    "images": {
+      "specialtySmall": "heroes/rampart/eurydis_spec-small.png",
+      "specialtyLarge": "heroes/rampart/eurydis_spec-large.png",
+      "large": "heroes/rampart/eurydis_portrait-large.png",
+      "small": "heroes/rampart/eurydis_portrait-small.png"
+    },
+    "army": [
+      {
+        "creature": "centaur",
+        "min": 12,
+        "max": 24
+      },
+      {
+        "creature": "woodElf",
+        "min": 1,
+        "max": 4
+      },
+      {
+        "creature": "mdtDryad",
+        "min": 3,
+        "max": 5
+      }
+    ],
+    "skills": [
+      {
+        "skill": "scouting",
+        "level": "basic"
+      },
+      {
+        "skill": "pathfinding",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "creature": "mdtDryad"
+    },
+    "texts": {
+      "name": "Eurydis",
+      "biography": "By cutting down trees in the north of Steadwick, monsters of Deyja awakened the Forest's spirits. Eurydis miraculously avoided death and, with other Dryads, fled to AvLee. Here she gathered an army to avenge her murdered sisters.",
+      "specialty": {
+        "name": "Dryads",
+        "description": "Increases the Attack and Defense skills of any Dryads and Oak Dryads for each level attained after 4th level. Additionally, Dryads and Oak Dryads get a permanent +1 Speed bonus",
+        "tooltip": "Creature Bonus: Dryad"
+      }
+    }
+  }
+}

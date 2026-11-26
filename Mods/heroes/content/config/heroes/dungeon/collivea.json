@@ -1,0 +1,52 @@
+{
+  "mdtCollivea": {
+    "class": "overlord",
+    "female": true,
+    "images": {
+      "specialtySmall": "heroes/dungeon/collivea_spec-small.bmp",
+      "specialtyLarge": "heroes/dungeon/collivea_spec-large.bmp",
+      "large": "heroes/dungeon/collivea_portrait-large.bmp",
+      "small": "heroes/dungeon/collivea_portrait-small.bmp"
+    },
+    "army": [
+      {
+        "creature": "troglodyte",
+        "min": 30,
+        "max": 40
+      },
+      {
+        "creature": "harpy",
+        "min": 4,
+        "max": 6
+      },
+      {
+        "creature": "beholder",
+        "min": 3,
+        "max": 4
+      }
+    ],
+    "skills": [
+      {
+        "skill": "archery",
+        "level": "basic"
+      },
+      {
+        "skill": "leadership",
+        "level": "basic"
+      }
+    ],
+    "specialty": {
+      "creature": "medusa"
+    },
+    "spellbook": [],
+    "texts": {
+      "name": "Collivea",
+      "biography": "When young Collivea joined the forces of Nighon, Warlocks were amazed to find out that she's resistant to the look of a Medusa. That settled her career as an Overlord.",
+      "specialty": {
+        "name": "Medusas",
+        "description": "Increases the Attack and Defense skills of any Medusas and Medusa Queens for each level attained after 4th level. Additionally, Medusas and Medusa Queens get a permanent +1 Speed bonus.",
+        "tooltip": "Creature Bonus: Medusas"
+      }
+    }
+  }
+}

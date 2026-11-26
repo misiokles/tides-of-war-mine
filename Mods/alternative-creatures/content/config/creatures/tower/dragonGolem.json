@@ -1,0 +1,240 @@
+{
+	"mdtDragonGolem" : {
+		"name" : {
+			"singular" : "Dragon Golem",
+			"plural" : "Dragon Golems"
+		},
+		"faction" : "tower",
+		"level" : 7,
+		"doubleWide" : true,
+		"cost" : {
+			"gold" : 4000,
+			"ore" : 2
+		},
+		"speed" : 15,
+		"hitPoints" : 300,
+		"attack" : 18,
+		"defense" : 25,
+		"damage" : {
+			"min" : 40,
+			"max" : 50
+		},
+		"fightValue" : 3550,
+		"aiValue" : 7600,
+		"advMapAmount" : {
+			"min" : 3,
+			"max" : 8
+		},
+		"growth" : 1,
+		"abilities" : {
+			"nonliving" : {
+				"type" : "NON_LIVING"
+			},
+			"magicResistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 40
+			},
+			"firstStrike" : {
+				"type" : "FIRST_STRIKE"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"icon" : "stackWindow/iconDamage",
+					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "any"
+				},
+				"values" : [
+					81,
+					82,
+					83,
+					84,
+					85,
+					90,
+					92,
+					94,
+					95,
+					99
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_ATTACK"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"graphics" : {
+			"iconLarge" : "creatures/tower/iconsBig/dragonGolemBig.png",
+			"iconSmall" : "creatures/tower/iconsSmall/dragonGolemSmall.png",
+			"map" : "creatures/tower/map/mapDragonGolem.def",
+			"animation" : "creatures/tower/battle/CDraGolem.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1.0
+			},
+			"timeBetweenFidgets" : 1
+		},
+		"sound" : {
+			"attack" : "creatures/tower/drakeGolem/DrGoATTK.wav",
+			"defend" : "creatures/tower/drakeGolem/DrGoDFND.wav",
+			"killed" : "creatures/tower/drakeGolem/DrGoDEAD.wav",
+			"move" : "creatures/tower/drakeGolem/DrGoMOVE.wav",
+			"wince" : "creatures/tower/drakeGolem/DrGoWNCE.wav"
+		}
+	}
+}

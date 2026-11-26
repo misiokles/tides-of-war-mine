@@ -1,0 +1,203 @@
+{
+	"mdtWerewolf" : {
+		"name" : {
+			"singular" : "Werewolf",
+			"plural" : "Werewolves"
+		},
+		"faction" : "necropolis",
+		"level" : 4,
+		"upgrades" : [
+			"mdtDireWerewolf"
+		],
+		"cost" : {
+			"gold" : 275
+		},
+		"speed" : 5,
+		"hitPoints" : 30,
+		"attack" : 11,
+		"defense" : 9,
+		"damage" : {
+			"min" : 6,
+			"max" : 11
+		},
+		"fightValue" : 503,
+		"aiValue" : 522,
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
+		},
+		"growth" : 5,
+		"abilities" : {
+			"undead" : {
+				"type" : "UNDEAD"
+			},
+			"generalDamageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeMelee",
+				"val" : 20
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					5,
+					7,
+					9,
+					12,
+					15,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		],
+		"graphics" : {
+			"iconLarge" : "creatures/necropolis/iconsbig/werewolf_big.png",
+			"iconSmall" : "creatures/necropolis/iconssmall/werewolf_small.png",
+			"map" : "creatures/necropolis/map/mapWerewolf.def",
+			"animation" : "creatures/necropolis/battle/werewolf.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1.0
+			},
+			"timeBetweenFidgets" : 1
+		},
+		"sound" : {
+			"attack" : "creatures/necropolis/werewolf/WEREATTACK.wav",
+			"defend" : "creatures/necropolis/werewolf/WEREDFND.wav",
+			"killed" : "creatures/necropolis/werewolf/WEREDEAD.wav",
+			"move" : "creatures/necropolis/werewolf/WEREMOVE.wav",
+			"wince" : "creatures/necropolis/werewolf/WEREHIT.wav"
+		}
+	}
+}

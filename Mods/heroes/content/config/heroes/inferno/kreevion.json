@@ -1,0 +1,54 @@
+{
+	"kreevionHeretic" : {
+		"class" : "heretic",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/inferno/kreevion_spec-small.bmp",
+			"specialtyLarge" : "heroes/inferno/kreevion_spec-large.bmp",
+			"large" : "heroes/inferno/kreevion_portrait-large.bmp",
+			"small" : "heroes/inferno/kreevion_portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "imp",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "gog",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "hellHound",
+				"min" : 3,
+				"max" : 4
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"spellScalingPercentage" : "frenzy"
+		},
+		"spellbook" : [
+			"frenzy"
+		],
+		"texts" : {
+			"name" : "Kreevion",
+			"biography" : "Rumor has it that Kreevion was born of pure wrath of Demons mourning the death of Lucifer Kreegan. Despite it most certainly being just a tale, this idea alone causes his subordinates to fear him.",
+			"specialty" : {
+				"name" : "Frenzy",
+				"description" : "Casts Frenzy with increased effect, based on hero level compared to the level of the target unit.",
+				"tooltip" : "Spell Bonus: Frenzy."
+			}
+		}
+	}
+}

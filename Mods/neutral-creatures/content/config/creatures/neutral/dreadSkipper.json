@@ -1,0 +1,198 @@
+{
+	"mdtDreadSkipper" : {
+		"name" : {
+			"singular" : "Dread Skipper",
+			"plural" : "Dread Skippers"
+		},
+		"faction" : "neutral",
+		"level" : 3,
+		"cost" : {
+			"gold" : 240
+		},
+		"speed" : 6,
+		"hitPoints" : 25,
+		"attack" : 8,
+		"defense" : 8,
+		"damage" : {
+			"min" : 4,
+			"max" : 5
+		},
+		"fightValue" : 311,
+		"aiValue" : 311,
+		"advMapAmount" : {
+			"min" : 12,
+			"max" : 25
+		},
+		"growth" : 7,
+		"hasDoubleWeek" : true,
+		"abilities" : {
+			"undead" : {
+				"type" : "UNDEAD"
+			},
+			"canSorrow" : {
+				"type" : "SPELL_BEFORE_ATTACK",
+				"subtype" : "sorrow",
+				"val" : 20,
+				"addInfo" : [
+					0,
+					2
+				]
+			},
+			"sorrowPower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 300 //spell power = 3
+			},
+			"sorrowLenght" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 5 //spell duration =5
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"icon" : "stackWindow/iconDamage",
+					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "ADDITIONAL_ATTACK"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{"bonus": {"type": "SPELL_BEFORE_ATTACK", "subtype": "sorrow", "addInfo": [0, 2]}, "values": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}
+		],
+		"graphics" : {
+			"iconSmall" : "creatures/neutral/iconsSmall/dskipperS.png",
+			"iconLarge" : "creatures/neutral/iconsBig/dskipperB.png",
+			"map" : "creatures/neutral/map/dskippermap.def",
+			"animation" : "creatures/neutral/battle/CSkipper.def",
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			},
+			"timeBetweenFidgets" : 1
+		},
+		"sound" : {
+			"attack" : "creatures/neutral/dreadSkipper/DRSKATTK.wav",
+			"defend" : "creatures/neutral/dreadSkipper/DRSKDFND.wav",
+			"killed" : "creatures/neutral/dreadSkipper/DRSKDEAD.wav",
+			"move" : "creatures/neutral/dreadSkipper/DRSKMOVE.wav",
+			"wince" : "creatures/neutral/dreadSkipper/DRSKWNCE.wav"
+		}
+	}
+}
