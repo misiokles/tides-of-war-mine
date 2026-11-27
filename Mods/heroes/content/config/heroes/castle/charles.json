@@ -44,7 +44,8 @@
 					"limiters" : [
 						{
 							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "mdtTemplar", "includeUpgrades": true
+							"creature" : "mdtTemplar",
+							"includeUpgrades" : true
 						}
 					]
 				}

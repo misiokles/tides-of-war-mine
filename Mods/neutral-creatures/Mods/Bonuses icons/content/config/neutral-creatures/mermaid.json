@@ -95,7 +95,18 @@
 				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [0, 0, 0, 1, 1, 1, 2, 2, 3, 3]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3
+				]
 			},
 			//			{
 			//				"bonus" :
@@ -133,7 +144,18 @@
 					},
 					"icon" : "bonuses/enchantedfortune.png"
 				},
-				"values" : [0, 0, 0, 1, 1, 1, 2, 2, 2, 3]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3
+				]
 			},
 			{
 				"bonus" : {

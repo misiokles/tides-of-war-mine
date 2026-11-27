@@ -1,54 +1,54 @@
 {
-  "mdtOdetta": {
-    "class": "wizard",
-    "female": true,
-    "images": {
-      "specialtySmall": "heroes/tower/odetta_spec-small.bmp",
-      "specialtyLarge": "heroes/tower/odetta_spec-big.bmp",
-      "large": "heroes/tower/odetta_portrait-big.bmp",
-      "small": "heroes/tower/odetta_portrait-small.bmp"
-    },
-    "army": [
-      {
-        "creature": "gremlin",
-        "min": 30,
-        "max": 40
-      },
-      {
-        "creature": "stoneGargoyle",
-        "min": 3,
-        "max": 5
-      },
-      {
-        "creature": "ironGolem",
-        "min": 2,
-        "max": 3
-      }
-    ],
-    "skills": [
-      {
-        "skill": "wisdom",
-        "level": "basic"
-      },
-      {
-        "skill": "scouting",
-        "level": "basic"
-      }
-    ],
-    "specialty": {
-      "spellScalingPercentage": "precision"
-    },
-    "spellbook": [
-      "mdtDivineArrows"
-    ],
-    "texts": {
-      "name": "Odetta",
-      "biography": "Even though Odetta's sight is good as new, she managed to improve it with a mixture of magic and technology. Now she is able to see even at the longest distances, which made her one of the best choices as a commander.",
-      "specialty": {
-        "name": "Precision",
-        "description": "Casts Precision with increased effect, based on hero level compared to the level of the target unit.",
-        "tooltip": "Spell Bonus: Precision"
-      }
-    }
-  }
+	"mdtOdetta" : {
+		"class" : "wizard",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "heroes/tower/odetta_spec-small.bmp",
+			"specialtyLarge" : "heroes/tower/odetta_spec-big.bmp",
+			"large" : "heroes/tower/odetta_portrait-big.bmp",
+			"small" : "heroes/tower/odetta_portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "gremlin",
+				"min" : 30,
+				"max" : 40
+			},
+			{
+				"creature" : "stoneGargoyle",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "ironGolem",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "wisdom",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"spellScalingPercentage" : "precision"
+		},
+		"spellbook" : [
+			"mdtDivineArrows"
+		],
+		"texts" : {
+			"name" : "Odetta",
+			"biography" : "Even though Odetta's sight is good as new, she managed to improve it with a mixture of magic and technology. Now she is able to see even at the longest distances, which made her one of the best choices as a commander.",
+			"specialty" : {
+				"name" : "Precision",
+				"description" : "Casts Precision with increased effect, based on hero level compared to the level of the target unit.",
+				"tooltip" : "Spell Bonus: Precision"
+			}
+		}
+	}
 }

@@ -1,51 +1,51 @@
 {
-  "eyzeaDemoniac": {
-    "class": "demoniac",
-    "female": true,
-    "images": {
-      "specialtySmall": "heroes/inferno/eyzea_spec-small.bmp",
-      "specialtyLarge": "heroes/inferno/eyzea_spec-large.bmp",
-      "large": "heroes/inferno/eyzea_portrait-large.bmp",
-      "small": "heroes/inferno/eyzea_portrait-small.bmp"
-    },
-    "army": [
-      {
-        "creature": "imp",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "hellHound",
-        "min": 1,
-        "max": 2
-      },
-      {
-        "creature": "mdtSukkub",
-        "min": 4,
-        "max": 7
-      }
-    ],
-    "skills": [
-      {
-        "skill": "diplomacy",
-        "level": "basic"
-      },
-      {
-        "skill": "intimidation",
-        "level": "basic"
-      }
-    ],
-    "specialty": {
-      "creature": "mdtSukkub"
-    },
-    "texts": {
-      "name": "Eyzea",
-      "biography": "Eyzea presents herself as the real mother of Xeron, commander of the Sons of Erebus. When Eeofol lost the War of Armageddon's Blade, she had to hide underground, fearing for her life. Now she awaits the moment to return to the surface and lead the Kreegan army to their final victory.",
-      "specialty": {
-        "name": "Succubi",
-        "description": "Increases the Attack and Defense skills of any Succubi and Lilims for each level attained after 4th level. Additionally, Succubi and Lilims get a permanent +1 Speed bonus",
-        "tooltip": "Creature Bonus: Succubi"
-      }
-    }
-  }
+	"eyzeaDemoniac" : {
+		"class" : "demoniac",
+		"female" : true,
+		"images" : {
+			"specialtySmall" : "heroes/inferno/eyzea_spec-small.bmp",
+			"specialtyLarge" : "heroes/inferno/eyzea_spec-large.bmp",
+			"large" : "heroes/inferno/eyzea_portrait-large.bmp",
+			"small" : "heroes/inferno/eyzea_portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "imp",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "hellHound",
+				"min" : 1,
+				"max" : 2
+			},
+			{
+				"creature" : "mdtSukkub",
+				"min" : 4,
+				"max" : 7
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "diplomacy",
+				"level" : "basic"
+			},
+			{
+				"skill" : "intimidation",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"creature" : "mdtSukkub"
+		},
+		"texts" : {
+			"name" : "Eyzea",
+			"biography" : "Eyzea presents herself as the real mother of Xeron, commander of the Sons of Erebus. When Eeofol lost the War of Armageddon's Blade, she had to hide underground, fearing for her life. Now she awaits the moment to return to the surface and lead the Kreegan army to their final victory.",
+			"specialty" : {
+				"name" : "Succubi",
+				"description" : "Increases the Attack and Defense skills of any Succubi and Lilims for each level attained after 4th level. Additionally, Succubi and Lilims get a permanent +1 Speed bonus",
+				"tooltip" : "Creature Bonus: Succubi"
+			}
+		}
+	}
 }

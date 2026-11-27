@@ -1,62 +1,62 @@
 {
-	"mdtDryad": {
-		"name": {
-			"singular": "Dryad",
-			"plural": "Dryads"
+	"mdtDryad" : {
+		"name" : {
+			"singular" : "Dryad",
+			"plural" : "Dryads"
 		},
-		"faction": "rampart",
-		"level": 4,
-		"upgrades": [
+		"faction" : "rampart",
+		"level" : 4,
+		"upgrades" : [
 			"mdtOakDryad"
 		],
-		"cost": {
-			"gold": 300
+		"cost" : {
+			"gold" : 300
 		},
-		"speed": 6,
-		"hitPoints": 35,
-		"attack": 8,
-		"defense": 12,
-		"damage": {
-			"max": 9,
-			"min": 7
+		"speed" : 6,
+		"hitPoints" : 35,
+		"attack" : 8,
+		"defense" : 12,
+		"damage" : {
+			"max" : 9,
+			"min" : 7
 		},
-		"fightValue": 615,
-		"aiValue": 648,
-		"advMapAmount": {
-			"min": 10,
-			"max": 20
+		"fightValue" : 615,
+		"aiValue" : 648,
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
 		},
-		"growth": 4,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"growth" : 4,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"blockAttack": {
-				"type": "GENERAL_ATTACK_REDUCTION",
-				"val": 20
+			"blockAttack" : {
+				"type" : "GENERAL_ATTACK_REDUCTION",
+				"val" : 20
 			},
-			"helpEnt2": {
-				"type": "SPELLCASTER",
-				"subtype": "symbiosis",
-				"val": 3
+			"helpEnt2" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "symbiosis",
+				"val" : 3
 			},
-			"spellPower": {
-				"type": "SPECIFIC_SPELL_POWER",
-				"subtype": "symbiosis",
-				"val": 30
+			"spellPower" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "symbiosis",
+				"val" : 30
 			},
-			"spellpoints": {
-				"type": "CASTS",
-				"val": 1
+			"spellpoints" : {
+				"type" : "CASTS",
+				"val" : 1
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -70,11 +70,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -88,11 +88,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -106,11 +106,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -124,11 +124,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -142,10 +142,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "ENEMY_DEFENCE_REDUCTION"
+				"bonus" : {
+					"type" : "ENEMY_DEFENCE_REDUCTION"
 				},
-				"values": [
+				"values" : [
 					6,
 					12,
 					18,
@@ -159,12 +159,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "earth",
-					"type": "SPELL_DAMAGE_REDUCTION",
-					"val": 100
+				"bonus" : {
+					"subtype" : "earth",
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"val" : 100
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -178,10 +178,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					4,
 					8,
 					12,
@@ -195,10 +195,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -212,24 +212,24 @@
 				]
 			}
 		],
-		"graphics": {
-			"iconLarge": "creatures/rampart/iconsBig/dryadBig.png",
-			"iconSmall": "creatures/rampart/iconsSmall/dryadSmall.png",
-			"map": "creatures/rampart/map/mapDryad.def",
-			"animation": "creatures/rampart/battle/dryad.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 2.2
+		"graphics" : {
+			"iconLarge" : "creatures/rampart/iconsBig/dryadBig.png",
+			"iconSmall" : "creatures/rampart/iconsSmall/dryadSmall.png",
+			"map" : "creatures/rampart/map/mapDryad.def",
+			"animation" : "creatures/rampart/battle/dryad.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 2.2
 			},
-			"timeBetweenFidgets": 1
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "creatures/rampart/dryad/DRYDATTK.wav",
-			"defend": "creatures/rampart/dryad/DRYDDFND.wav",
-			"killed": "creatures/rampart/dryad/DRYDKILL.wav",
-			"move": "creatures/rampart/dryad/DRYDMOVE.wav",
-			"wince": "creatures/rampart/dryad/DRYDWNCE.wav"
+		"sound" : {
+			"attack" : "creatures/rampart/dryad/DRYDATTK.wav",
+			"defend" : "creatures/rampart/dryad/DRYDDFND.wav",
+			"killed" : "creatures/rampart/dryad/DRYDKILL.wav",
+			"move" : "creatures/rampart/dryad/DRYDMOVE.wav",
+			"wince" : "creatures/rampart/dryad/DRYDWNCE.wav"
 		}
 	}
 }

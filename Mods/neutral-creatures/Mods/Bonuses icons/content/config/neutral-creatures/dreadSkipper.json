@@ -132,7 +132,28 @@
 					1
 				]
 			},
-			{"bonus": {"type": "SPELL_BEFORE_ATTACK", "subtype": "sorrow", "addInfo": [0, 2]}, "values": [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]}
+			{
+				"bonus" : {
+					"type" : "SPELL_BEFORE_ATTACK",
+					"subtype" : "sorrow",
+					"addInfo" : [
+						0,
+						2
+					]
+				},
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			}
 		]
 	}
 }

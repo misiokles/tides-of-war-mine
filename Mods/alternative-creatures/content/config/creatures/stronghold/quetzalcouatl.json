@@ -1,258 +1,258 @@
 {
-	"mdtQuetzalcouatl": {
-		"name": {
-			"singular": "Quetzalcouatl",
-			"plural": "Quetzalcouatls"
+	"mdtQuetzalcouatl" : {
+		"name" : {
+			"singular" : "Quetzalcouatl",
+			"plural" : "Quetzalcouatls"
 		},
-		"faction": "stronghold",
-		"level": 6,
-		"doubleWide": true,
-		"cost": {
-			"gold": 950
+		"faction" : "stronghold",
+		"level" : 6,
+		"doubleWide" : true,
+		"cost" : {
+			"gold" : 950
 		},
-		"speed": 14,
-		"hitPoints": 85,
-		"attack": 18,
-		"defense": 11,
-		"damage": {
-			"min": 18,
-			"max": 24
+		"speed" : 14,
+		"hitPoints" : 85,
+		"attack" : 18,
+		"defense" : 11,
+		"damage" : {
+			"min" : 18,
+			"max" : 24
 		},
-		"fightValue": 1588,
-		"aiValue": 1829,
-		"advMapAmount": {
-			"max": 10,
-			"min": 5
+		"fightValue" : 1588,
+		"aiValue" : 1829,
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"growth": 2,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"growth" : 2,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"stoneGazeImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "stoneGaze",
-				"addInfo": 0,
-				"description": "{Unbounded}\nImmune to ability-type spells from the base game and ToW."
+			"stoneGazeImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "stoneGaze",
+				"addInfo" : 0,
+				"description" : "{Unbounded}\nImmune to ability-type spells from the base game and ToW."
 			},
-			"poisonImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "poison",
-				"addInfo": 0,
-				"hidden": true
+			"poisonImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "poison",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"bindImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "bind",
-				"addInfo": 0,
-				"hidden": true
+			"bindImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "bind",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"diseaseImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "disease",
-				"addInfo": 0,
-				"hidden": true
+			"diseaseImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "disease",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"paralyzeImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "paralyze",
-				"addInfo": 0,
-				"hidden": true
+			"paralyzeImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "paralyze",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"ageImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "age",
-				"addInfo": 0,
-				"hidden": true
+			"ageImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "age",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"deathCloudImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "deathCloud",
-				"addInfo": 0,
-				"hidden": true
+			"deathCloudImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "deathCloud",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"thunderboltImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "thunderbolt",
-				"addInfo": 0,
-				"hidden": true
+			"thunderboltImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "thunderbolt",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"dispelHelpfulImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "dispelHelpful",
-				"addInfo": 0,
-				"hidden": true
+			"dispelHelpfulImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "dispelHelpful",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"deathStareImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "deathStare",
-				"addInfo": 0,
-				"hidden": true
+			"deathStareImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "deathStare",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"acidBreathImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "acidBreath",
-				"addInfo": 0,
-				"hidden": true
+			"acidBreathImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "acidBreath",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"acidBreathDamageImm": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "acidBreathDamage",
-				"addInfo": 0,
-				"hidden": true
+			"acidBreathDamageImm" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "acidBreathDamage",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_castleMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:castleMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_castleMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:castleMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_castleMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:castleMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_castleMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:castleMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_catapultShot": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:catapultShot",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_catapultShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:catapultShot",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_cyclopsShot": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:cyclopsShot",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_cyclopsShot" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:cyclopsShot",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_dungeonMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:dungeonMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_dungeonMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:dungeonMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_dungeonMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:dungeonMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_dungeonMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:dungeonMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_fireballAbility": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:fireballAbility",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_fireballAbility" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:fireballAbility",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_firstAid": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:firstAid",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_firstAid" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:firstAid",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_fortressMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:fortressMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_fortressMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:fortressMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_fortressMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:fortressMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_fortressMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:fortressMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_infernoMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:infernoMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_infernoMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:infernoMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_infernoMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:infernoMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_infernoMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:infernoMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_mdtRage": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "tides-of-war.alternative-creatures:mdtRage",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_mdtRage" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:mdtRage",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_mdtTrawl": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "tides-of-war.alternative-creatures:mdtTrawl",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_mdtTrawl" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:mdtTrawl",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_necropolisMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:necropolisMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_necropolisMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:necropolisMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_necropolisMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:necropolisMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_necropolisMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:necropolisMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_rampartMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:rampartMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_rampartMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:rampartMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_rampartMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:rampartMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_rampartMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:rampartMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_strongholdMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:strongholdMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_strongholdMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:strongholdMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_strongholdMoatTrigger": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:strongholdMoatTrigger",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_strongholdMoatTrigger" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:strongholdMoatTrigger",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_summonDemons": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:summonDemons",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_summonDemons" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:summonDemons",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_symbiosis": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "tides-of-war.alternative-creatures:symbiosis",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_symbiosis" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:symbiosis",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_symbiosis2": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "tides-of-war.alternative-creatures:symbiosis2",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_symbiosis2" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "tides-of-war.alternative-creatures:symbiosis2",
+				"addInfo" : 0,
+				"hidden" : true
 			},
-			"unbounded_towerMoat": {
-				"type": "SPELL_IMMUNITY",
-				"subtype": "core:towerMoat",
-				"addInfo": 0,
-				"hidden": true
+			"unbounded_towerMoat" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "core:towerMoat",
+				"addInfo" : 0,
+				"hidden" : true
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -266,11 +266,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -284,11 +284,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -302,11 +302,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -320,11 +320,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -338,10 +338,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "ADDITIONAL_RETALIATION"
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -355,12 +355,12 @@
 				]
 			},
 			{
-				"bonus": {
+				"bonus" : {
 					// TODO ICON: no verified standalone spell-level immunity sprite; retain optional Bonus Icons value-based fallback.
 					"description" : "Spell level immunity\nImmune to spells up to the indicated level.",
-					"type": "LEVEL_SPELL_IMMUNITY"
+					"type" : "LEVEL_SPELL_IMMUNITY"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -374,24 +374,24 @@
 				]
 			}
 		],
-		"graphics": {
-			"iconLarge": "creatures/stronghold/iconsbig/qcouatl_big.png",
-			"iconSmall": "creatures/stronghold/iconssmall/qcouatl_small.png",
-			"map": "creatures/stronghold/map/mapQcouatl.def",
-			"animation": "creatures/stronghold/battle/CQouatl.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1.0
+		"graphics" : {
+			"iconLarge" : "creatures/stronghold/iconsbig/qcouatl_big.png",
+			"iconSmall" : "creatures/stronghold/iconssmall/qcouatl_small.png",
+			"map" : "creatures/stronghold/map/mapQcouatl.def",
+			"animation" : "creatures/stronghold/battle/CQouatl.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1.0
 			},
-			"timeBetweenFidgets": 1
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "creatures/stronghold/couatl/COATATTK.wav",
-			"defend": "creatures/stronghold/couatl/COATDFND.wav",
-			"killed": "creatures/stronghold/couatl/COATDEAD.wav",
-			"move": "creatures/stronghold/couatl/COATMOVE.wav",
-			"wince": "creatures/stronghold/couatl/COATWNCE.wav"
+		"sound" : {
+			"attack" : "creatures/stronghold/couatl/COATATTK.wav",
+			"defend" : "creatures/stronghold/couatl/COATDFND.wav",
+			"killed" : "creatures/stronghold/couatl/COATDEAD.wav",
+			"move" : "creatures/stronghold/couatl/COATMOVE.wav",
+			"wince" : "creatures/stronghold/couatl/COATWNCE.wav"
 		}
 	}
 }

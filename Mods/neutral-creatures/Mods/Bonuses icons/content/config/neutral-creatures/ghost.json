@@ -137,9 +137,37 @@
 					"subtype" : "sorrow",
 					"icon" : "bonuses/sorrowattack.png"
 				},
-				"values" : [7, 14, 21, 28, 35, 42, 49, 56, 63, 70]
+				"values" : [
+					7,
+					14,
+					21,
+					28,
+					35,
+					42,
+					49,
+					56,
+					63,
+					70
+				]
 			},
-			{"bonus": {"type": "SPELL_IMMUNITY", "subtype": "blind"}, "values": [false, false, false, false, false, false, false, true, true, true]}
+			{
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "blind"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
 		]
 	}
 }

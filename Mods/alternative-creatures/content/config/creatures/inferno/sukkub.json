@@ -1,60 +1,60 @@
 {
-	"mdtSukkub": {
-		"name": {
-			"singular": "Succubus",
-			"plural": "Succubi"
+	"mdtSukkub" : {
+		"name" : {
+			"singular" : "Succubus",
+			"plural" : "Succubi"
 		},
-		"faction": "inferno",
-		"level": 4,
-		"upgrades": [
+		"faction" : "inferno",
+		"level" : 4,
+		"upgrades" : [
 			"mdtLilim"
 		],
-		"cost": {
-			"gold": 275
+		"cost" : {
+			"gold" : 275
 		},
-		"speed": 7,
-		"hitPoints": 25,
-		"shots": 8,
-		"attack": 12,
-		"defense": 7,
-		"damage": {
-			"max": 8,
-			"min": 5
+		"speed" : 7,
+		"hitPoints" : 25,
+		"shots" : 8,
+		"attack" : 12,
+		"defense" : 7,
+		"damage" : {
+			"max" : 8,
+			"min" : 5
 		},
-		"fightValue": 481,
-		"aiValue": 490,
-		"advMapAmount": {
-			"min": 10,
-			"max": 20
+		"fightValue" : 481,
+		"aiValue" : 490,
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
 		},
-		"growth": 4,
-		"abilities": {
-			"shoter": {
-				"type": "SHOOTER"
+		"growth" : 4,
+		"abilities" : {
+			"shoter" : {
+				"type" : "SHOOTER"
 			},
-			"canFly": {
-				"type": "FLYING"
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"spellAfterAttack": {
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "mdtHateSpike",
-				"val": 1
+			"spellAfterAttack" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "mdtHateSpike",
+				"val" : 1
 			},
-			"towDemonMarker": {
-				"type": "tides-of-war.alternative-creatures:demons",
-				"val": 1
+			"towDemonMarker" : {
+				"type" : "tides-of-war.alternative-creatures:demons",
+				"val" : 1
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -68,11 +68,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -86,11 +86,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMax"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -104,11 +104,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageMin"
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -122,11 +122,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -140,12 +140,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "earth",
-					"type": "SPELL_DAMAGE_REDUCTION",
-					"val": 100
+				"bonus" : {
+					"subtype" : "earth",
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"val" : 100
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -159,10 +159,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "NO_DISTANCE_PENALTY"
+				"bonus" : {
+					"type" : "NO_DISTANCE_PENALTY"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -176,10 +176,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -193,10 +193,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "NO_WALL_PENALTY"
+				"bonus" : {
+					"type" : "NO_WALL_PENALTY"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -210,29 +210,29 @@
 				]
 			}
 		],
-		"graphics": {
-			"iconLarge": "creatures/inferno/iconsBig/sukkubBig.bmp",
-			"iconSmall": "creatures/inferno/iconsSmall/sukkubSmall.bmp",
-			"map": "creatures/inferno/map/sukkubMap.def",
-			"animation": "creatures/inferno/battle/Csukub.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 0.8
+		"graphics" : {
+			"iconLarge" : "creatures/inferno/iconsBig/sukkubBig.bmp",
+			"iconSmall" : "creatures/inferno/iconsSmall/sukkubSmall.bmp",
+			"map" : "creatures/inferno/map/sukkubMap.def",
+			"animation" : "creatures/inferno/battle/Csukub.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 0.8
 			},
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "creatures/inferno/battle/projectile/null.def",
-				"attackClimaxFrame": 8,
-				"offset": {
-					"lowerX": 28,
-					"lowerY": 3,
-					"middleX": 62,
-					"middleY": -53,
-					"upperX": 37,
-					"upperY": -98
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "creatures/inferno/battle/projectile/null.def",
+				"attackClimaxFrame" : 8,
+				"offset" : {
+					"lowerX" : 28,
+					"lowerY" : 3,
+					"middleX" : 62,
+					"middleY" : -53,
+					"upperX" : 37,
+					"upperY" : -98
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -248,13 +248,13 @@
 				]
 			}
 		},
-		"sound": {
-			"attack": "creatures/inferno/sukkub/SUCCATTACK.wav",
-			"defend": "creatures/inferno/sukkub/SUCCDFND.wav",
-			"killed": "creatures/inferno/sukkub/SUCCDEAD.wav",
-			"move": "creatures/inferno/sukkub/SUCCMOVE.wav",
-			"wince": "creatures/inferno/sukkub/SUCCHIT.wav",
-			"shoot": "creatures/inferno/sukkub/SUCCSHOT.wav"
+		"sound" : {
+			"attack" : "creatures/inferno/sukkub/SUCCATTACK.wav",
+			"defend" : "creatures/inferno/sukkub/SUCCDFND.wav",
+			"killed" : "creatures/inferno/sukkub/SUCCDEAD.wav",
+			"move" : "creatures/inferno/sukkub/SUCCMOVE.wav",
+			"wince" : "creatures/inferno/sukkub/SUCCHIT.wav",
+			"shoot" : "creatures/inferno/sukkub/SUCCSHOT.wav"
 		}
 	}
 }

@@ -1,49 +1,49 @@
 {
-	"mdtDrakeGolem": {
-		"name": {
-			"singular": "Drake Golem",
-			"plural": "Drake Golems"
+	"mdtDrakeGolem" : {
+		"name" : {
+			"singular" : "Drake Golem",
+			"plural" : "Drake Golems"
 		},
-		"faction": "tower",
-		"level": 7,
-		"upgrades": [
+		"faction" : "tower",
+		"level" : 7,
+		"upgrades" : [
 			"mdtDragonGolem"
 		],
-		"doubleWide": true,
-		"cost": {
-			"gold": 2000
+		"doubleWide" : true,
+		"cost" : {
+			"gold" : 2000
 		},
-		"speed": 9,
-		"hitPoints": 200,
-		"attack": 16,
-		"defense": 19,
-		"damage": {
-			"max": 50,
-			"min": 40
+		"speed" : 9,
+		"hitPoints" : 200,
+		"attack" : 16,
+		"defense" : 19,
+		"damage" : {
+			"max" : 50,
+			"min" : 40
 		},
-		"fightValue": 3050,
-		"aiValue": 4700,
-		"advMapAmount": {
-			"min": 4,
-			"max": 10
+		"fightValue" : 3050,
+		"aiValue" : 4700,
+		"advMapAmount" : {
+			"min" : 4,
+			"max" : 10
 		},
-		"growth": 1,
-		"abilities": {
-			"nonliving": {
-				"type": "NON_LIVING"
+		"growth" : 1,
+		"abilities" : {
+			"nonliving" : {
+				"type" : "NON_LIVING"
 			},
-			"magicResistance": {
-				"type": "MAGIC_RESISTANCE",
-				"val": 20
+			"magicResistance" : {
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 20
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "attack"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -57,11 +57,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "PRIMARY_SKILL",
-					"subtype": "defence"
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -75,13 +75,13 @@
 				]
 			},
 			{
-				"bonus": {
+				"bonus" : {
 					"icon" : "stackWindow/iconDamage",
 					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageBoth"
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -95,11 +95,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -113,10 +113,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "ADDITIONAL_RETALIATION"
+				"bonus" : {
+					"type" : "ADDITIONAL_RETALIATION"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -130,10 +130,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "BLOCKS_RETALIATION"
+				"bonus" : {
+					"type" : "BLOCKS_RETALIATION"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					true,
@@ -147,11 +147,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "any"
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "any"
 				},
-				"values": [
+				"values" : [
 					45,
 					50,
 					55,
@@ -165,10 +165,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -182,10 +182,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "UNLIMITED_RETALIATIONS"
+				"bonus" : {
+					"type" : "UNLIMITED_RETALIATIONS"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -199,24 +199,24 @@
 				]
 			}
 		],
-		"graphics": {
-			"iconLarge": "creatures/tower/iconsBig/drakeGolemBig.png",
-			"iconSmall": "creatures/tower/iconsSmall/drakeGolemSmall.png",
-			"map": "creatures/tower/map/mapDrakeGolem.def",
-			"animation": "creatures/tower/battle/CLizGolem.def",
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1.0
+		"graphics" : {
+			"iconLarge" : "creatures/tower/iconsBig/drakeGolemBig.png",
+			"iconSmall" : "creatures/tower/iconsSmall/drakeGolemSmall.png",
+			"map" : "creatures/tower/map/mapDrakeGolem.def",
+			"animation" : "creatures/tower/battle/CLizGolem.def",
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1.0
 			},
-			"timeBetweenFidgets": 1
+			"timeBetweenFidgets" : 1
 		},
-		"sound": {
-			"attack": "creatures/tower/drakeGolem/DrGoATTK.wav",
-			"defend": "creatures/tower/drakeGolem/DrGoDFND.wav",
-			"killed": "creatures/tower/drakeGolem/DrGoDEAD.wav",
-			"move": "creatures/tower/drakeGolem/DrGoMOVE.wav",
-			"wince": "creatures/tower/drakeGolem/DrGoWNCE.wav"
+		"sound" : {
+			"attack" : "creatures/tower/drakeGolem/DrGoATTK.wav",
+			"defend" : "creatures/tower/drakeGolem/DrGoDFND.wav",
+			"killed" : "creatures/tower/drakeGolem/DrGoDEAD.wav",
+			"move" : "creatures/tower/drakeGolem/DrGoMOVE.wav",
+			"wince" : "creatures/tower/drakeGolem/DrGoWNCE.wav"
 		}
 	}
 }

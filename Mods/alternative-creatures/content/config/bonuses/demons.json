@@ -1,6 +1,6 @@
 {
-	"demons": {
-		"hidden": true,
-		"creatureNature": false
+	"demons" : {
+		"hidden" : true,
+		"creatureNature" : false
 	}
 }

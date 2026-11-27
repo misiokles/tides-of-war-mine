@@ -1,51 +1,51 @@
 {
-  "mdtIrrigus": {
-    "class": "planeswalker",
-    "female": false,
-    "images": {
-      "specialtySmall": "heroes/conflux/irrigus_spec-small.bmp",
-      "specialtyLarge": "heroes/conflux/irrigus_spec-large.bmp",
-      "large": "heroes/conflux/irrigus_portrait-large.bmp",
-      "small": "heroes/conflux/irrigus_portrait-small.bmp"
-    },
-    "army": [
-      {
-        "creature": "pixie",
-        "min": 15,
-        "max": 25
-      },
-      {
-        "creature": "mdtTriton",
-        "min": 3,
-        "max": 5
-      },
-      {
-        "creature": "mdtTriton",
-        "min": 2,
-        "max": 3
-      }
-    ],
-    "skills": [
-      {
-        "skill": "tactics",
-        "level": "basic"
-      },
-      {
-        "skill": "armorer",
-        "level": "basic"
-      }
-    ],
-    "specialty": {
-      "creature": "mdtTriton"
-    },
-    "texts": {
-      "name": "Irrigus",
-      "biography": "Irrigus have never felt loyal to the Triton Empire, which occupies the whole Endless Ocean. Because of that, he gladly serves the Masters of the Elements after he felt called to the Conflux.",
-      "specialty": {
-        "name": "Tritons",
-        "description": "Increases the Attack and Defense skills of any Tritons and Abyssal Tritons for each level attained after 3rd level. Additionally, Tritons and Abyssal Tritons get a permanent +1 Speed bonus.",
-        "tooltip": "Creature Bonus: Tritons"
-      }
-    }
-  }
+	"mdtIrrigus" : {
+		"class" : "planeswalker",
+		"female" : false,
+		"images" : {
+			"specialtySmall" : "heroes/conflux/irrigus_spec-small.bmp",
+			"specialtyLarge" : "heroes/conflux/irrigus_spec-large.bmp",
+			"large" : "heroes/conflux/irrigus_portrait-large.bmp",
+			"small" : "heroes/conflux/irrigus_portrait-small.bmp"
+		},
+		"army" : [
+			{
+				"creature" : "pixie",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "mdtTriton",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "mdtTriton",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"skills" : [
+			{
+				"skill" : "tactics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"creature" : "mdtTriton"
+		},
+		"texts" : {
+			"name" : "Irrigus",
+			"biography" : "Irrigus have never felt loyal to the Triton Empire, which occupies the whole Endless Ocean. Because of that, he gladly serves the Masters of the Elements after he felt called to the Conflux.",
+			"specialty" : {
+				"name" : "Tritons",
+				"description" : "Increases the Attack and Defense skills of any Tritons and Abyssal Tritons for each level attained after 3rd level. Additionally, Tritons and Abyssal Tritons get a permanent +1 Speed bonus.",
+				"tooltip" : "Creature Bonus: Tritons"
+			}
+		}
+	}
 }

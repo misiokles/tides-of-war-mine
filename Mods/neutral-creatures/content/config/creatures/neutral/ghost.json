@@ -172,9 +172,37 @@
 					"type" : "SPELL_AFTER_ATTACK",
 					"subtype" : "sorrow"
 				},
-				"values" : [7, 14, 21, 28, 35, 42, 49, 56, 63, 70]
-			},
-			{"bonus": {"type": "SPELL_IMMUNITY", "subtype": "blind"}, "values": [false, false, false, false, false, false, false, true, true, true]}
+				"values" : [
+					7,
+					14,
+					21,
+					28,
+					35,
+					42,
+					49,
+					56,
+					63,
+					70
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_IMMUNITY",
+					"subtype" : "blind"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
 		],
 		"graphics" : {
 			"iconSmall" : "creatures/neutral/iconsSmall/ghostS.png",
