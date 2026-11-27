@@ -39,7 +39,7 @@
 			},
 			{
 				"bonus" : {
-					"icon" : "stackWindow/iconDamage",
+					"icon" : "bonuses/placeholder.png",
 					"description" : "Damage (min/max)\nIncreases both minimum and maximum damage.",
 					"type" : "CREATURE_DAMAGE",
 					"subtype" : "creatureDamageBoth"

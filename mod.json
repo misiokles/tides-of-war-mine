@@ -5,12 +5,16 @@
   "contact": "http://www.forum.acidcave.net/topic.php?TID=1423",
   "licenseName": "Creative Commons Attribution-ShareAlike",
   "licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "downloadSize": 28.4,
   "compatibility": {
     "min": "1.8.0"
   },
   "changelog": {
+    "1.1.2": [
+      "Intervention: allied resurrection at full power, enemy resurrection at 100/90/75/60% by Water Magic mastery.",
+      "Optional HotA hero balance compatibility submod."
+    ],
     "1.1.1": [
       "Stack Experience UI: short descriptions, combined damage icon and missing-icon markers. No gameplay changes."
     ],
