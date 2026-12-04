@@ -5,32 +5,19 @@
 	"contact" : "http://www.forum.acidcave.net/topic.php?TID=1423",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "1.1.2",
+	"version" : "1.0.50",
 	"downloadSize" : 28.4,
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.1.2" : [
-			"Intervention: allied resurrection at full power, enemy resurrection at 100/90/75/60% by Water Magic mastery.",
-			"Optional HotA hero balance compatibility submod."
-		],
-		"1.1.1" : [
-			"Stack Experience UI: short descriptions, combined damage icon and missing-icon markers. No gameplay changes."
-		],
-		"1.1.0" : [
-			"VCMI 1.8 compatibility and balance audit",
-			"Stack Experience alternatives, spell and hero specialty corrections",
-			"Aura of Power cache refresh and creature encyclopedia"
-		],
-		"1.0.84" : [
-			"Adjust Triton and Abyssal Triton recruitment costs"
-		],
-		"1.0.51" : [
-			"Modernize legacy bonus value types for VCMI 1.8"
-		],
 		"1.0.50" : [
-			"Update to vmci-1.8 format"
+			"Paladin undead destroy spell can hurt also demons (now it's possible to implement initial feature).",
+			"Stack Experience alternatives, spell and hero specialty corrections",
+			"Creature encyclopedia",
+			"Added compatibility patch for HotA's Game Balance Changes",
+			"Aura of Power balance 20/35/50; friendly targeting and non-cumulative stack effects",
+			"Fix Charles and Verstan upgrade limiters; align hero specialty descriptions with engine behavior"
 		],
 		"1.0.49" : [
 			"Added Turkish translation"
@@ -159,24 +146,6 @@
 		],
 		"1.0.0" : [
 			"Initial release"
-		],
-		"1.0.65" : [
-			"Expand Unbounded to core and ToW ability spells"
-		],
-		"1.0.68" : [
-			"Changed Shooting Visuals compatibility: special combat spells"
-		],
-		"1.0.71" : [
-			"Complete Unbounded compatibility manifests"
-		],
-		"1.0.85" : [
-			"Fix Charles and Verstan upgrade limiters; align hero specialty descriptions with engine behavior"
-		],
-		"1.0.86" : [
-			"Restore Thyroc Disease, scale Precision, restore original creature specialty descriptions, correct Expert Aura of Power water bonus"
-		],
-		"1.0.87" : [
-			"Aura of Power balance 20/35/50; friendly targeting and non-cumulative stack effects; Hokori rework pending"
 		]
 	},
 	"czech" : {
